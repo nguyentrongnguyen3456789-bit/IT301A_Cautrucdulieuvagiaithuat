@@ -7,15 +7,11 @@ def find_order(orders, code):
 
     while i < len(orders):
         checked += 1
-
         if orders[i]["status"] != "Đã hủy":
             if orders[i]["code"] == code:
                 return i, checked
-
         i += 1
-
     return None, checked
-
 
 today = [
     {"code": "DH1001", "status": "Đang giao"},
